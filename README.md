@@ -6,9 +6,7 @@
 
 **Prism Analyzer 是一个游戏市场多模态洞察引擎。它通过融合分析玩家社区情绪、直播热度与核心游戏指标，旨在从复杂的数据中提取真正有价值的业务洞察。**
 
----
 
-*Read this in other languages: [English](README.en.md), [中文](README.md)*
 
 ![Project Demo GIF]([这里替换成你的项目GIF或截图链接])
 
